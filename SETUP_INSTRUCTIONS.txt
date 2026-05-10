@@ -1,0 +1,57 @@
+============================================
+   DocuMind AI — Complete Setup Guide
+============================================
+
+STEP 1: Open Command Prompt / Terminal
+---------------------------------------
+Windows: Press Windows+R → type cmd → Enter
+Mac/Linux: Open Terminal app
+
+STEP 2: Go to this project folder
+---------------------------------------
+Type: cd path\to\documind-final
+Example: cd Desktop\documind-final
+
+STEP 3: Create Virtual Environment
+---------------------------------------
+Type: python -m venv venv
+
+STEP 4: Activate Virtual Environment
+---------------------------------------
+Windows: venv\Scripts\activate
+Mac/Linux: source venv/bin/activate
+
+You should see (venv) at start of terminal line ✅
+
+STEP 5: Install all libraries
+---------------------------------------
+Type: pip install -r requirements.txt
+Wait 2-3 minutes for everything to install.
+
+STEP 6: Add your Gemini API Key
+---------------------------------------
+1. Go to: https://aistudio.google.com
+2. Sign in with Google account
+3. Click "Get API Key" → Copy it
+4. Open the .env file in this folder
+5. Replace "paste_your_key_here" with your key
+   Example: GOOGLE_API_KEY=AIzaSyABC123xyz
+
+STEP 7: Run the App
+---------------------------------------
+Type: streamlit run app.py
+
+Browser opens at: http://localhost:8501
+
+STEP 8: Use the App
+---------------------------------------
+1. Paste API key in sidebar
+2. Upload any PDF file
+3. Click "Process & Index"
+4. Type your question
+5. Click "Ask →" → Get answer!
+
+============================================
+   If you get any error, contact:
+   harshavardhankilari14@gmail.com
+============================================
